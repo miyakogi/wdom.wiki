@@ -1,8 +1,10 @@
+# DOM
+
 WDOM is based on DOM level 4 standard.
 
-# DOM Standard
-
 ## Events
+
+Note: Event propagation control has not been implemented yet.
 
 - [x] Interface Event
     - [x] readonly attribute type
@@ -30,6 +32,12 @@ WDOM is based on DOM level 4 standard.
         - [ ] method handleEvent
 
 ## Nodes
+
+Note: Queries using CSS selectors have not been implemented yet.
+
+Note: MutationObserver is not implemented yet. Please use `MutationEvent`s instead.
+
+Note: NameSpace will not be supported in plan
 
 - Node tree
 - [ ] Mixin NonElementParentNode
@@ -198,3 +206,30 @@ WDOM is based on DOM level 4 standard.
     - [ ] method supports
     - [x] method toString
     - [x] `for ... in ...` operation (`__iter__`)
+
+
+# CSS
+
+https://drafts.csswg.org/cssom/
+
+- [ ] interface StyleSheet
+- [ ] interface CSSStyleSheet
+- [ ] interface StyleSheetList
+- [ ] interface LinkStyle
+- [x] interface CSSRuleList
+- [ ] interface CSSRule
+- [x] interface CSSStyleRule
+- [ ] interface CSSImportRule
+- [ ] interface CSSGroupingRule
+- [ ] interface CSSMediaRule
+- [ ] interface CSSMarginRule
+- [ ] interface CSSNamespaceRule
+- [x] interface CSSStyleDeclaration
+- [ ] interface ElementSCCInlineStyle
+
+# WebComponents
+
+- Templates [will not support]
+- HTML Imports [will not support]
+- Custom Elements [in plan]
+- Shadow DOM [will not support]
