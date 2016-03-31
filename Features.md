@@ -220,6 +220,27 @@ Note: NameSpace will not be supported in plan
         - [ ] readonly attribute nodeValue
         - [ ] readonly attribute textContent
         - [ ] readonly attribute ownerElement
+
+    - HTML extention
+        - [ ] attribute title
+        - [ ] attribute lang
+        - [ ] attribute translate
+        - [ ] attribute dir
+        - [ ] readonly attribute dataset
+        - [x] attribute hidden
+        - [x] method click
+        - [ ] attribute tagIndex
+        - [ ] method focus
+        - [ ] method blur
+        - [ ] attribute accessKey
+        - [ ] readonly attribute accessKeyLabel
+        - [x] attribute draggable
+        - [ ] attribute dropzone
+        - [ ] attribute contextMenu
+        - [ ] attribute spellcheck
+        - [ ] method forceSleppCheck
+
+        - [ ] interface HTMLInputElement
 - [x] Interface CharacterData
     - inherit Node ChildNode
     - [x] attribute data
