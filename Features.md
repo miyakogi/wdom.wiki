@@ -1,6 +1,6 @@
 # DOM
 
-WDOM is based on DOM level 4 standard.
+WDOM is based on DOM level 4 and HTML living standard.
 
 ## Events
 
@@ -109,10 +109,64 @@ Note: NameSpace will not be supported in plan
     - [x] method appendChild
     - [x] method replaceChild
     - [x] method removeChild
-    - [ ] method index [not standard]
-    - [ ] method empty [not standard]
+    - [x] method index [not standard]
+    - [x] method empty [not standard]
 - [x] Interface Document
+    - [ ] readonly attribute URL
+    - [ ] readonly attribute documentURI
+    - [ ] readonly attribute origin
+    - [ ] readonly attribute compatMode
+    - [x] readonly attribute characterSet
+    - [x] readonly attribute charset
+    - [ ] readonly attribute inputEncoding
+    - [ ] readonly attribute contentType
+    - [x] readonly attribute doctype
+    - [ ] method getElementsByTagName
+    - [ ] method getElementsByTagNameNS
+    - [ ] method getElementsByClassName
+    - [ ] method createElement
+    - [ ] method createElementNS
+    - [ ] method createDocumentFragment
+    - [ ] method createTextNode
+    - [ ] method createComment
+    - [ ] method createProcessingInstruction
+    - [ ] method importNode
+    - [ ] method createAttribute
+    - [ ] method createAttributeNS
+    - [ ] method createRange
+    - [ ] method createNodeIterator
+    - [ ] method createTreeWalker
     - [ ] Interface DOMImplementation
+    - HTML extention
+        - [ ] readonly attribute location
+        - [ ] attribute domain
+        - [ ] readonly attribute domain
+        - [ ] attribute cookie
+        - [ ] readonly attribute lastModified
+        - [ ] readonly attribute readyState
+        - [x] attribute title
+        - [ ] attribute dir
+        - [x] attribute body
+        - [x] readonly attribute head
+        - [ ] readonly attribute images
+        - [ ] readonly attribute embeds
+        - [ ] readonly attribute links
+        - [ ] readonly attribute forms
+        - [ ] readonly attribute scripts
+        - [ ] method getElementsByName
+        - [ ] readonly attribute currentScript
+        - [ ] method close
+        - [ ] method write
+        - [ ] method writeln
+        - [x] readonly attribute defaultView
+        - [ ] readonly attribute activeElement
+        - [ ] method hasFocus
+        - [ ] attribute designMode
+        - [ ] method execCommand
+        - [ ] method queryCommandEnabled
+        - [ ] method queryCommandIndeterm
+        - [ ] method queryCommandState
+        - [ ] method queryCommandValue
 - [x] Interface DocumentType
 - [x] Interface DocumentFragment
     - inherit Node
@@ -229,7 +283,7 @@ https://drafts.csswg.org/cssom/
 
 # WebComponents
 
-- Templates [will not support]
+- Templates [in plan]
 - HTML Imports [will not support]
 - Custom Elements [in plan]
 - Shadow DOM [will not support]
