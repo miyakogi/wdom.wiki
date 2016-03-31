@@ -124,15 +124,16 @@ Note: NameSpace will not be supported in plan
     - [ ] method getElementsByTagName
     - [ ] method getElementsByTagNameNS
     - [ ] method getElementsByClassName
-    - [ ] method createElement
+    - [x] method createElement
     - [ ] method createElementNS
-    - [ ] method createDocumentFragment
-    - [ ] method createTextNode
-    - [ ] method createComment
+    - [x] method createDocumentFragment
+    - [x] method createTextNode
+    - [x] method createComment
     - [ ] method createProcessingInstruction
     - [ ] method importNode
-    - [ ] method createAttribute
+    - [x] method createAttribute
     - [ ] method createAttributeNS
+    - [x] method createEvent
     - [ ] method createRange
     - [ ] method createNodeIterator
     - [ ] method createTreeWalker
