@@ -6,6 +6,8 @@ WDOM is based on DOM level 4 and HTML living standard.
 
 Note: Event propagation control has not been implemented yet.
 
+Based on [DOM Standard](https://dom.spec.whatwg.org/)
+
 - [x] Interface Event
     - [x] readonly attribute type
     - [x] readonly attribute target
@@ -38,6 +40,8 @@ Note: Queries using CSS selectors have not been implemented yet.
 Note: MutationObserver is not implemented yet. Please use `MutationEvent`s instead.
 
 Note: NameSpace will not be supported in plan
+
+Based on [DOM Standard](https://dom.spec.whatwg.org/), including extensions defined in [DOM Parsing and Serialization](https://w3c.github.io/DOM-Parsing/) and [HTML Standard](https://html.spec.whatwg.org/multipage/)
 
 - Node tree
 - [ ] Mixin NonElementParentNode
@@ -244,6 +248,11 @@ Note: NameSpace will not be supported in plan
         - [ ] method forceSleppCheck
 
         - [ ] interface HTMLInputElement
+
+    - DOM Parsing extention
+        - [x] attribute innerHTML
+        - [ ] attribute outerHTML
+        - [x] method insertAdjacentHTML
 - [x] Interface CharacterData
     - inherit Node ChildNode
     - [x] attribute data
