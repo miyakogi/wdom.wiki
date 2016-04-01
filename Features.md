@@ -53,7 +53,9 @@ Note: NameSpace will not be supported in plan
     - [ ] method queryAll
     - [ ] method querySelector
     - [ ] method querySelectorAll
-- [ ] Mixin NonDocumentTypeChildNode
+- [x] Mixin NonDocumentTypeChildNode
+    - [x] readonly attribute previousElementSibling
+    - [x] readonly attribute nextElementSibling
 - [x] Mixin ChildNode
     - [x] method before
     - [x] method after
