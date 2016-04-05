@@ -47,9 +47,9 @@ Based on [DOM Standard](https://dom.spec.whatwg.org/), including extensions defi
 - [ ] Mixin NonElementParentNode
 - [ ] Mixin DocumentOrShadowRoot
 - [x] Mixin ParentNode
-    - [ ] readonly attribute children
-    - [ ] readonly attribute firstElementChild
-    - [ ] readonly attribute lastElementChild
+    - [x] readonly attribute children
+    - [x] readonly attribute firstElementChild
+    - [x] readonly attribute lastElementChild
     - [ ] readonly attribute childElementCount
     - [x] method prepend
     - [x] method append
@@ -262,13 +262,15 @@ Based on [DOM Standard](https://dom.spec.whatwg.org/), including extensions defi
     - [x] method insertData
     - [x] method deleteData
     - [x] method replaceData
-- [ ] Interface Text
+- [x] Interface Text
     - inherit CharacterData
     - [ ] method splitText
     - [ ] readonly attribute wholeText
 - [x] Interface RawHTML [not standard]
+    - inherit CharacterData
 - [ ] Interface ProcessingInstruction
 - [x] Interface Comment
+    - inherit CharacterData
 
 ## Ranges
 
