@@ -4,114 +4,114 @@
 ### [baseguide](http://basegui.de/)
 
 
-[![baseguide](wiki/images/baseguide.png)](wiki/images/baseguide.png)
+[![baseguide](images/baseguide.png)](images/baseguide.png)
 
 ### [bijou](http://andhart.github.io/bijou/)
 
 
-[![bijou](wiki/images/bijou.png)](wiki/images/bijou.png)
+[![bijou](images/bijou.png)](images/bijou.png)
 
 ### [blaze](http://blazecss.com/)
 
 
-[![blaze](wiki/images/blaze.png)](wiki/images/blaze.png)
+[![blaze](images/blaze.png)](images/blaze.png)
 
 ### [bootstrap3](http://getbootstrap.com/)
 
 
-[![bootstrap3](wiki/images/bootstrap3.png)](wiki/images/bootstrap3.png)
+[![bootstrap3](images/bootstrap3.png)](images/bootstrap3.png)
 
 ### [bulma](http://bulma.io/)
 
 
-[![bulma](wiki/images/bulma.png)](wiki/images/bulma.png)
+[![bulma](images/bulma.png)](images/bulma.png)
 
 ### [foundation](http://foundation.zurb.com/)
 
 
-[![foundation](wiki/images/foundation.png)](wiki/images/foundation.png)
+[![foundation](images/foundation.png)](images/foundation.png)
 
 ### [furtive](http://furtive.co/)
 
 
-[![furtive](wiki/images/furtive.png)](wiki/images/furtive.png)
+[![furtive](images/furtive.png)](images/furtive.png)
 
 ### [groundwork](https://groundworkcss.github.io/groundwork/)
 
 
-[![groundwork](wiki/images/groundwork.png)](wiki/images/groundwork.png)
+[![groundwork](images/groundwork.png)](images/groundwork.png)
 
 ### [ink](http://ink.sapo.pt/)
 
 
-[![ink](wiki/images/ink.png)](wiki/images/ink.png)
+[![ink](images/ink.png)](images/ink.png)
 
 ### [kathamo](http://kathamo.github.io/)
 
 
-[![kathamo](wiki/images/kathamo.png)](wiki/images/kathamo.png)
+[![kathamo](images/kathamo.png)](images/kathamo.png)
 
 ### [kube](https://imperavi.com/kube/)
 
 
-[![kube](wiki/images/kube.png)](wiki/images/kube.png)
+[![kube](images/kube.png)](images/kube.png)
 
 ### [mdl](http://www.getmdl.io/)
 
 
-[![mdl](wiki/images/mdl.png)](wiki/images/mdl.png)
+[![mdl](images/mdl.png)](images/mdl.png)
 
 ### [milligram](http://milligram.github.io/)
 
 
-[![milligram](wiki/images/milligram.png)](wiki/images/milligram.png)
+[![milligram](images/milligram.png)](images/milligram.png)
 
 ### [mui](https://www.muicss.com/)
 
 
-[![mui](wiki/images/mui.png)](wiki/images/mui.png)
+[![mui](images/mui.png)](images/mui.png)
 
 ### [papier](http://gugel.io/papier/)
 
 
-[![papier](wiki/images/papier.png)](wiki/images/papier.png)
+[![papier](images/papier.png)](images/papier.png)
 
 ### [picnic](http://picnicss.com/)
 
 
-[![picnic](wiki/images/picnic.png)](wiki/images/picnic.png)
+[![picnic](images/picnic.png)](images/picnic.png)
 
 ### [pure](http://purecss.io/)
 
 
-[![pure](wiki/images/pure.png)](wiki/images/pure.png)
+[![pure](images/pure.png)](images/pure.png)
 
 ### [schema](http://danmalarkey.github.io/schema/)
 
 
-[![schema](wiki/images/schema.png)](wiki/images/schema.png)
+[![schema](images/schema.png)](images/schema.png)
 
 ### [semantic](http://semantic-ui.com/)
 
 
-[![semantic](wiki/images/semantic.png)](wiki/images/semantic.png)
+[![semantic](images/semantic.png)](images/semantic.png)
 
 ### [siimple](https://siimple.github.io/)
 
 
-[![siimple](wiki/images/siimple.png)](wiki/images/siimple.png)
+[![siimple](images/siimple.png)](images/siimple.png)
 
 ### [skeleton](http://getskeleton.com/)
 
 
-[![skeleton](wiki/images/skeleton.png)](wiki/images/skeleton.png)
+[![skeleton](images/skeleton.png)](images/skeleton.png)
 
 ### [skyblue](http://stanko.github.io/skyblue/)
 
 
-[![skyblue](wiki/images/skyblue.png)](wiki/images/skyblue.png)
+[![skyblue](images/skyblue.png)](images/skyblue.png)
 
 ### [spark](http://codewithspark.com/)
 
 
-[![spark](wiki/images/spark.png)](wiki/images/spark.png)
+[![spark](images/spark.png)](images/spark.png)
