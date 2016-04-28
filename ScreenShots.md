@@ -7,184 +7,207 @@ and taken on FireFox with 1280px width.
 
 ## [Baseguide](http://basegui.de/)
 
-
-License: [MIT License](https://github.com/slavanga/baseguide/blob/master/LICENSE)
-Module: `wdom.themes.baseguide`
+- Project page: [http://basegui.de/](http://basegui.de/)
+- Project repo: [https://github.com/slavanga/baseguide](https://github.com/slavanga/baseguide)
+- License: [MIT License](https://github.com/slavanga/baseguide/blob/master/LICENSE)
+- WDOM Module: `wdom.themes.baseguide` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/baseguide.py))
 
 [![Baseguide](images/Baseguide.png)](images/Baseguide.png)
 
 ## [Bijou](http://andhart.github.io/bijou/)
 
-
-License: [MIT License](https://github.com/andhart/bijou/blob/master/LICENSE)
-Module: `wdom.themes.bijou`
+- Project page: [http://andhart.github.io/bijou/](http://andhart.github.io/bijou/)
+- Project repo: [https://github.com/andhart/bijou](https://github.com/andhart/bijou)
+- License: [MIT License](https://github.com/andhart/bijou/blob/master/LICENSE)
+- WDOM Module: `wdom.themes.bijou` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/bijou.py))
 
 [![Bijou](images/Bijou.png)](images/Bijou.png)
 
 ## [Blaze](http://blazecss.com/)
 
-
-License: [MIT License](https://github.com/BlazeCSS/blaze/blob/master/LICENSE)
-Module: `wdom.themes.blaze`
+- Project page: [http://blazecss.com/](http://blazecss.com/)
+- Project repo: [https://github.com/BlazeCSS/blaze](https://github.com/BlazeCSS/blaze)
+- License: [MIT License](https://github.com/BlazeCSS/blaze/blob/master/LICENSE)
+- WDOM Module: `wdom.themes.blaze` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/blaze.py))
 
 [![Blaze](images/Blaze.png)](images/Blaze.png)
 
 ## [Bootstrap3](http://getbootstrap.com/)
 
-
-License: [MIT License](https://github.com/twbs/bootstrap/blob/master/LICENSE)
-Module: `wdom.themes.bootstrap3`
+- Project page: [http://getbootstrap.com/](http://getbootstrap.com/)
+- Project repo: [https://github.com/twbs/bootstrap](https://github.com/twbs/bootstrap)
+- License: [MIT License](https://github.com/twbs/bootstrap/blob/master/LICENSE)
+- WDOM Module: `wdom.themes.bootstrap3` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/bootstrap3.py))
 
 [![Bootstrap3](images/Bootstrap3.png)](images/Bootstrap3.png)
 
 ## [Bulma](http://bulma.io/)
 
-
-License: [MIT License](https://github.com/jgthms/bulma/blob/master/LICENSE)
-Module: `wdom.themes.bulma`
+- Project page: [http://bulma.io/](http://bulma.io/)
+- Project repo: [https://github.com/jgthms/bulma/](https://github.com/jgthms/bulma/)
+- License: [MIT License](https://github.com/jgthms/bulma/blob/master/LICENSE)
+- WDOM Module: `wdom.themes.bulma` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/bulma.py))
 
 [![Bulma](images/Bulma.png)](images/Bulma.png)
 
 ## [Foundation](http://foundation.zurb.com/)
 
-
-License: [MIT License](https://github.com/zurb/foundation-sites/blob/develop/LICENSE)
-Module: `wdom.themes.foundation`
+- Project page: [http://foundation.zurb.com/](http://foundation.zurb.com/)
+- Project repo: [https://github.com/zurb/foundation-sites](https://github.com/zurb/foundation-sites)
+- License: [MIT License](https://github.com/zurb/foundation-sites/blob/develop/LICENSE)
+- WDOM Module: `wdom.themes.foundation` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/foundation.py))
 
 [![Foundation](images/Foundation.png)](images/Foundation.png)
 
 ## [Furtive](http://furtive.co/)
 
-
-License: [MIT License](https://github.com/johnotander/furtive/blob/master/LICENSE)
-Module: `wdom.themes.furtive`
+- Project page: [http://furtive.co/](http://furtive.co/)
+- Project repo: [https://github.com/johnotander/furtive](https://github.com/johnotander/furtive)
+- License: [MIT License](https://github.com/johnotander/furtive/blob/master/LICENSE)
+- WDOM Module: `wdom.themes.furtive` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/furtive.py))
 
 [![Furtive](images/Furtive.png)](images/Furtive.png)
 
 ## [Broundwork](https://groundworkcss.github.io/groundwork/)
 
-
-License: [MIT License](https://github.com/groundworkcss/groundwork/blob/master/LICENSE)
-Module: `wdom.themes.groundwork`
+- Project page: [https://groundworkcss.github.io/groundwork/](https://groundworkcss.github.io/groundwork/)
+- Project repo: [https://github.com/groundworkcss/groundwork](https://github.com/groundworkcss/groundwork)
+- License: [MIT License](https://github.com/groundworkcss/groundwork/blob/master/LICENSE)
+- WDOM Module: `wdom.themes.groundwork` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/groundwork.py))
 
 [![Broundwork](images/Broundwork.png)](images/Broundwork.png)
 
 ## [INK](http://ink.sapo.pt/)
 
-
-License: [MIT License](https://github.com/sapo/Ink/blob/develop/LICENSE)
-Module: `wdom.themes.ink`
+- Project page: [http://ink.sapo.pt/](http://ink.sapo.pt/)
+- Project repo: [https://github.com/sapo/Ink/](https://github.com/sapo/Ink/)
+- License: [MIT License](https://github.com/sapo/Ink/blob/develop/LICENSE)
+- WDOM Module: `wdom.themes.ink` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/ink.py))
 
 [![INK](images/INK.png)](images/INK.png)
 
 ## [KATHAMO](http://kathamo.github.io/)
 
-
-License: [MIT License](https://github.com/kathamo/Kathamo/blob/master/LICENSE)
-Module: `wdom.themes.kathamo`
+- Project page: [http://kathamo.github.io/](http://kathamo.github.io/)
+- Project repo: [https://github.com/kathamo/Kathamo](https://github.com/kathamo/Kathamo)
+- License: [MIT License](https://github.com/kathamo/Kathamo/blob/master/LICENSE)
+- WDOM Module: `wdom.themes.kathamo` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/kathamo.py))
 
 [![KATHAMO](images/KATHAMO.png)](images/KATHAMO.png)
 
 ## [Kube](https://imperavi.com/kube/)
 
-
-License: [MIT License](https://imperavi.com/kube/#kube-intro)
-Module: `wdom.themes.kube`
+- Project page: [https://imperavi.com/kube/](https://imperavi.com/kube/)
+- Project repo: [https://github.com/imperavi/kube](https://github.com/imperavi/kube)
+- License: [MIT License](https://imperavi.com/kube/#kube-intro)
+- WDOM Module: `wdom.themes.kube` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/kube.py))
 
 [![Kube](images/Kube.png)](images/Kube.png)
 
 ## [Material Design Lite (MDL)](http://www.getmdl.io/)
 
-
-License: [Apache License 2.0](https://github.com/google/material-design-lite/blob/master/LICENSE)
-Module: `wdom.themes.mdl`
+- Project page: [http://www.getmdl.io/](http://www.getmdl.io/)
+- Project repo: [https://github.com/google/material-design-lite](https://github.com/google/material-design-lite)
+- License: [Apache License 2.0](https://github.com/google/material-design-lite/blob/master/LICENSE)
+- WDOM Module: `wdom.themes.mdl` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/mdl.py))
 
 [![Material Design Lite (MDL)](images/Material Design Lite (MDL).png)](images/Material Design Lite (MDL).png)
 
 ## [Milligram](http://milligram.github.io/)
 
-
-License: [MIT License](https://github.com/milligram/milligram/blob/master/license)
-Module: `wdom.themes.milligram`
+- Project page: [http://milligram.github.io/](http://milligram.github.io/)
+- Project repo: [https://github.com/milligram/milligram](https://github.com/milligram/milligram)
+- License: [MIT License](https://github.com/milligram/milligram/blob/master/license)
+- WDOM Module: `wdom.themes.milligram` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/milligram.py))
 
 [![Milligram](images/Milligram.png)](images/Milligram.png)
 
 ## [MUI](https://www.muicss.com/)
 
-
-License: [MIT License](https://github.com/muicss/mui/blob/master/LICENSE.txt)
-Module: `wdom.themes.mui`
+- Project page: [https://www.muicss.com/](https://www.muicss.com/)
+- Project repo: [https://github.com/muicss/mui](https://github.com/muicss/mui)
+- License: [MIT License](https://github.com/muicss/mui/blob/master/LICENSE.txt)
+- WDOM Module: `wdom.themes.mui` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/mui.py))
 
 [![MUI](images/MUI.png)](images/MUI.png)
 
 ## [Papier](http://gugel.io/papier/)
 
-
-License: [MIT License](https://github.com/alexanderGugel/papier/blob/master/LICENSE.md)
-Module: `wdom.themes.papier`
+- Project page: [http://gugel.io/papier/](http://gugel.io/papier/)
+- Project repo: [https://github.com/alexanderGugel/papier](https://github.com/alexanderGugel/papier)
+- License: [MIT License](https://github.com/alexanderGugel/papier/blob/master/LICENSE.md)
+- WDOM Module: `wdom.themes.papier` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/papier.py))
 
 [![Papier](images/Papier.png)](images/Papier.png)
 
 ## [Picnic](http://picnicss.com/)
 
-
-License: [MIT License](https://github.com/picnicss/picnic/blob/master/LICENSE)
-Module: `wdom.themes.picnic`
+- Project page: [http://picnicss.com/](http://picnicss.com/)
+- Project repo: [https://github.com/picnicss/picnic](https://github.com/picnicss/picnic)
+- License: [MIT License](https://github.com/picnicss/picnic/blob/master/LICENSE)
+- WDOM Module: `wdom.themes.picnic` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/picnic.py))
 
 [![Picnic](images/Picnic.png)](images/Picnic.png)
 
 ## [Pure](http://purecss.io/)
 
-
-License: [BSD License](https://github.com/yahoo/pure/blob/master/LICENSE.md)
-Module: `wdom.themes.pure`
+- Project page: [http://purecss.io/](http://purecss.io/)
+- Project repo: [https://github.com/yahoo/pure/](https://github.com/yahoo/pure/)
+- License: [BSD License](https://github.com/yahoo/pure/blob/master/LICENSE.md)
+- WDOM Module: `wdom.themes.pure` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/pure.py))
 
 [![Pure](images/Pure.png)](images/Pure.png)
 
 ## [Schema](http://danmalarkey.github.io/schema/)
 
-
-License: [MIT License & CC BY 3.0 (EasyDropdown)](https://github.com/danmalarkey/schema#license)
-Module: `wdom.themes.schema`
+- Project page: [http://danmalarkey.github.io/schema/](http://danmalarkey.github.io/schema/)
+- Project repo: [https://github.com/danmalarkey/schema](https://github.com/danmalarkey/schema)
+- License: [MIT License & CC BY 3.0 (EasyDropdown)](https://github.com/danmalarkey/schema#license)
+- WDOM Module: `wdom.themes.schema` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/schema.py))
 
 [![Schema](images/Schema.png)](images/Schema.png)
 
 ## [Semantic UI (Semantic)](http://semantic-ui.com/)
 
-
-License: [MIT License](https://github.com/Semantic-Org/Semantic-UI/blob/master/LICENSE.md)
-Module: `wdom.themes.semantic`
+- Project page: [http://semantic-ui.com/](http://semantic-ui.com/)
+- Project repo: [https://github.com/semantic-org/semantic-ui/](https://github.com/semantic-org/semantic-ui/)
+- License: [MIT License](https://github.com/Semantic-Org/Semantic-UI/blob/master/LICENSE.md)
+- WDOM Module: `wdom.themes.semantic` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/semantic.py))
 
 [![Semantic UI (Semantic)](images/Semantic UI (Semantic).png)](images/Semantic UI (Semantic).png)
 
 ## [Siimple](https://siimple.github.io/)
 
-
-License: [MIT License](https://github.com/siimple/siimple/blob/master/LICENSE.md)
-Module: `wdom.themes.siimple`
+- Project page: [https://siimple.github.io/](https://siimple.github.io/)
+- Project repo: [https://github.com/siimple/siimple/](https://github.com/siimple/siimple/)
+- License: [MIT License](https://github.com/siimple/siimple/blob/master/LICENSE.md)
+- WDOM Module: `wdom.themes.siimple` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/siimple.py))
 
 [![Siimple](images/Siimple.png)](images/Siimple.png)
 
 ## [Skeleton](http://getskeleton.com/)
 
-
-License: [MIT License](https://github.com/dhg/Skeleton/blob/master/LICENSE.md)
-Module: `wdom.themes.skeleton`
+- Project page: [http://getskeleton.com/](http://getskeleton.com/)
+- Project repo: [https://github.com/dhg/Skeleton](https://github.com/dhg/Skeleton)
+- License: [MIT License](https://github.com/dhg/Skeleton/blob/master/LICENSE.md)
+- WDOM Module: `wdom.themes.skeleton` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/skeleton.py))
 
 [![Skeleton](images/Skeleton.png)](images/Skeleton.png)
 
 ## [SkyBlue](http://stanko.github.io/skyblue/)
 
-
-License: [MIT License](https://github.com/Stanko/skyblue/blob/gh-pages/LICENSE.md)
-Module: `wdom.themes.skyblue`
+- Project page: [http://stanko.github.io/skyblue/](http://stanko.github.io/skyblue/)
+- Project repo: [https://github.com/Stanko/skyblue](https://github.com/Stanko/skyblue)
+- License: [MIT License](https://github.com/Stanko/skyblue/blob/gh-pages/LICENSE.md)
+- WDOM Module: `wdom.themes.skyblue` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/skyblue.py))
 
 [![SkyBlue](images/SkyBlue.png)](images/SkyBlue.png)
 
 ## [Spark](http://codewithspark.com/)
 
-
-License: [MIT License](https://github.com/twistedpixel/spark/blob/master/dist/LICENSE)
-Module: `wdom.themes.spark`
+- Project page: [http://codewithspark.com/](http://codewithspark.com/)
+- Project repo: [https://github.com/twistedpixel/spark/](https://github.com/twistedpixel/spark/)
+- License: [MIT License](https://github.com/twistedpixel/spark/blob/master/dist/LICENSE)
+- WDOM Module: `wdom.themes.spark` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/spark.py))
 
 [![Spark](images/Spark.png)](images/Spark.png)
