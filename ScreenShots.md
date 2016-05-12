@@ -68,14 +68,14 @@ and taken on FireFox with 1280px width.
 
 [![Furtive](images/Furtive.png)](images/Furtive.png)
 
-## [Broundwork](https://groundworkcss.github.io/groundwork/)
+## [Groundwork](https://groundworkcss.github.io/groundwork/)
 
 - Project page: [https://groundworkcss.github.io/groundwork/](https://groundworkcss.github.io/groundwork/)
 - Project repo: [https://github.com/groundworkcss/groundwork](https://github.com/groundworkcss/groundwork)
 - License: [MIT License](https://github.com/groundworkcss/groundwork/blob/master/LICENSE)
 - WDOM module: `wdom.themes.groundwork` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/groundwork.py))
 
-[![Broundwork](images/Broundwork.png)](images/Broundwork.png)
+[![Groundwork](images/Groundwork.png)](images/Groundwork.png)
 
 ## [INK](http://ink.sapo.pt/)
 
