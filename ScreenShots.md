@@ -50,6 +50,15 @@ and taken on FireFox with 1280px width.
 
 [![Bulma](images/Bulma.png)](images/Bulma.png)
 
+## [Concise](http://http://concisecss.com/)
+
+- Project page: [http://http://concisecss.com/](http://http://concisecss.com/)
+- Project repo: [https://github.com/ConciseCSS/concise.css](https://github.com/ConciseCSS/concise.css)
+- License: [MIT License](https://github.com/ConciseCSS/concise.css/blob/master/LICENSE)
+- WDOM module: `wdom.themes.concise` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/concise.py))
+
+[![Concise](images/Concise.png)](images/Concise.png)
+
 ## [Foundation](http://foundation.zurb.com/)
 
 - Project page: [http://foundation.zurb.com/](http://foundation.zurb.com/)
