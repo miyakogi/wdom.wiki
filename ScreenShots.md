@@ -229,3 +229,12 @@ and taken on FireFox with 1280px width.
 - WDOM module: `wdom.themes.spectre` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/spectre.py))
 
 [![Spectre](images/Spectre.png)](images/Spectre.png)
+
+## [Vital](https://vitalcss.com/)
+
+- Project page: [https://vitalcss.com/](https://vitalcss.com/)
+- Project repo: [https://github.com/doximity/vital](https://github.com/doximity/vital)
+- License: [Apache 2.0](https://github.com/doximity/vital/blob/master/LICENSE.md)
+- WDOM module: `wdom.themes.vital` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/vital.py))
+
+[![Vital](images/Vital.png)](images/Vital.png)
