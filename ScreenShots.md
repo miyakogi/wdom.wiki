@@ -220,3 +220,12 @@ and taken on FireFox with 1280px width.
 - WDOM module: `wdom.themes.spark` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/spark.py))
 
 [![Spark](images/Spark.png)](images/Spark.png)
+
+## [Spectre](https://picturepan2.github.io/spectre)
+
+- Project page: [https://picturepan2.github.io/spectre](https://picturepan2.github.io/spectre)
+- Project repo: [https://github.com/picturepan2/spectre](https://github.com/picturepan2/spectre)
+- License: [MIT License](https://github.com/picturepan2/spectre/blob/master/LICENSE)
+- WDOM module: `wdom.themes.spectre` ([source code](https://github.com/miyakogi/wdom/blob/dev/wdom/themes/spectre.py))
+
+[![Spectre](images/Spectre.png)](images/Spectre.png)
